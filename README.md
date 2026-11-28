@@ -1,6 +1,6 @@
 # Arel Kair
 
-Software developer who enjoys hard problems, from reverse engineering to real-time multiplayer. Focused on performance and privacy, and open to new projects.
+Developer focused on reverse engineering, static recompilation, low-level systems and AI, building complex projects from the ground up to learn how things work.
 
 ## Projects
 
