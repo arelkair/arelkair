@@ -5,7 +5,6 @@ Developer focused on reverse engineering, static recompilation, low-level system
 ## Projects
 
 - **[Wii Party Recomp](https://github.com/arelkair/wiiparty-recomp)**: Wii Party running natively on PC, with no emulator.
-- **[Nivra](https://nivra.arelkair.dev)**: a private organizer for the browser. No account needed.
 - **[Pool](https://pool.arelkair.dev)**: 2D 8-ball with online 1v1 and a custom physics engine.
 
 ## Stack
